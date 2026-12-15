@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#07080b" />
+  <title>Basebeauty — декорации для ТВ и мероприятий</title>
+  <meta name="description" content="Проектируем и производим декорации для телестудий, шоу, концертов и выставок. От первого эскиза до монтажа на площадке. Проекты и контакты Basebeauty." />
+  <meta property="og:title" content="Basebeauty — декорации для ТВ и мероприятий" />
+  <meta property="og:description" content="Дизайн и производство декораций для телестудий, сцены и городских событий." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <link rel="icon" type="image/svg+xml" href="./mark.svg" />
+  <link rel="preload" href="./media/cover.webp" as="image" fetchpriority="high" />
+  <link rel="stylesheet" href="./src/style.css" />
+  <script type="module" src="./src/main.ts"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6.5 4.8c0-1.1 1.12-1.74 2.05-1.21l12 7.2c.94.56.94 1.86 0 2.42l-12 7.2c-.93.53-2.05-.11-2.05-1.21z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3.1" d="M8.2 4.5v15M15.8 4.5v15"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
+  </svg>
+
+  <header id="header">
+    <div class="page-width header-inner">
+      <a class="brand" href="#home" aria-label="Basebeauty, на главную"><img src="./mark.svg" alt="" width="58" height="36" />basebeauty</a>
+      <nav id="nav" aria-label="Главное меню">
+        <a href="#projects">Проекты</a>
+        <a href="#services">Услуги</a>
+        <a href="#about">О компании</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="#contacts" class="pill" data-brief>Обсудить проект<svg class="icon"><use href="#diagonal"/></svg></a>
+      <button type="button" class="menu-button" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <video id="intro" loop muted playsinline preload="none" poster="./media/cover.webp" aria-hidden="true">
+        <source src="./media/studio-portrait.mp4" media="(max-aspect-ratio: 4/5)" type="video/mp4"/>
+        <source src="./media/studio.mp4" type="video/mp4"/>
+      </video>
+      <div class="page-width hero-content">
+        <div class="eyebrow"><span class="live"></span>Дизайн и производство</div>
+        <h1 id="hero-title"><span>Декорации для ТВ</span> <span>и мероприятий</span></h1>
+        <a class="reel-link" href="./media/reel.mp4" aria-haspopup="dialog">
+          <span class="reel-icon"><svg class="icon"><use href="#play"/></svg></span>
+          <span>Смотреть шоурил</span><time datetime="PT24S">00:24</time>
+        </a>
+      </div>
+      <div class="page-width hero-bottom">
+        <a class="down-link" href="#projects"><svg class="icon down"><use href="#arrow"/></svg>Листайте вниз</a>
+        <div class="controls" hidden>
+          <button type="button" id="sound" aria-label="Включить звук">
+            <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="sound-title">Звук выкл.</span>
+          </button>
+          <button type="button" id="playback" aria-label="Воспроизвести фон">
+            <svg class="progress" viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="24" pathLength="1" /></svg>
+            <svg class="icon"><use href="#play"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="page-width section" aria-labelledby="projects-title">
+      <div class="eyebrow"><span class="live"></span>Портфолио</div>
+      <h2 id="projects-title" data-appear>Избранные проекты</h2>
+      <div class="projects">
+        <a class="project" data-appear data-project href="./media/ntv.webp">
+          <div class="photo"><img src="./media/ntv.webp" width="1200" height="801" alt="Камера в студии программы «Анатомия дня»" loading="lazy" /></div>
+          <div class="project-info"><div><p>Телестудия · НТВ</p><h3>«Анатомия дня»</h3></div><svg class="icon"><use href="#diagonal"/></svg></div>
+        </a>
+        <a class="project" data-appear data-project href="./media/concert.webp">
+          <div class="photo"><img src="./media/concert.webp" width="1200" height="801" alt="Освещённый красный занавес над концертной сценой" loading="lazy" /></div>
+          <div class="project-info"><div><p>Концерт · Сценография</p><h3>Юбилей Игоря Крутого</h3></div><svg class="icon"><use href="#diagonal"/></svg></div>
+        </a>
+        <a class="project" data-appear data-project href="./media/tverskaya.webp">
+          <div class="photo"><img src="./media/tverskaya.webp" width="1200" height="801" alt="Артисты у декораций на Тверской улице" loading="lazy" /></div>
+          <div class="project-info"><div><p>Городское мероприятие</p><h3>День города Москвы</h3></div><svg class="icon"><use href="#diagonal"/></svg></div>
+        </a>
+      </div>
+    </section>
+
+    <section id="services" aria-labelledby="services-title">
+      <div class="page-width section section-grid">
+        <div>
+          <div class="eyebrow"><span class="live"></span>Услуги</div>
+          <h2 id="services-title" data-appear>Что мы <br/>создаём</h2>
+        </div>
+        <div class="services-list" data-appear>
+          <details name="services" open>
+            <summary><span>01</span>Телестудии и шоу</summary>
+            <div class="description"><p>Проектируем интерьер студии под формат передачи. Расставляем подиумы, экраны и места для гостей с учётом ракурсов съёмки и движения камер.</p></div>
+          </details>
+          <details name="services">
+            <summary><span>02</span>Сцены и концерты</summary>
+            <div class="description"><p>Создаём декорации для концертов, театральных постановок и церемоний. Продумываем смену сцен и согласуем конструкции с командой по свету и видео.</p></div>
+          </details>
+          <details name="services">
+            <summary><span>03</span>События и фестивали</summary>
+            <div class="description"><p>Оформляем городские праздники, корпоративные и частные мероприятия. Собираем входные группы, фотозоны и объёмные декорации под размеры площадки.</p></div>
+          </details>
+          <details name="services">
+            <summary><span>04</span>Выставки и презентации</summary>
+            <div class="description"><p>Разрабатываем и производим выставочные стенды, витрины и пространства для презентаций. Планируем маршрут посетителей и подбираем материалы под фирменный стиль.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section page-width section-grid" aria-labelledby="about-title">
+      <div>
+        <div class="eyebrow"><span class="live"></span>О компании</div>
+        <h2 id="about-title" data-appear>Почему <br/>выбирают нас</h2>
+        <div class="backstage" data-appear><img loading="lazy" src="./media/stage.webp" alt="Команда на сцене перед концертом" width="1024" height="684" /></div>
+      </div>
+      <div class="benefits" data-appear>
+        <p>В Basebeauty художники и мастера работают вместе от первого эскиза до монтажа на площадке.</p>
+        <div>
+          <h3>Больше 25 лет в профессии</h3>
+          <p>Знаем, как меняется цвет под студийным светом и какие детали попадут в крупный план. Учитываем это уже на этапе эскиза.</p>
+        </div>
+        <div>
+          <h3>Собственное производство</h3>
+          <p>Изготавливаем конструкции и декоративные элементы в своей мастерской. Можем проверить стыки, фактуру и отделку до выезда на монтаж.</p>
+        </div>
+        <div>
+          <h3>К первой репетиции</h3>
+          <p>Составляем график работ с учётом даты эфира. Заранее согласуем со службами площадки, когда завезти и собрать декорации, чтобы осталось время на репетицию.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacts">
+    <div class="page-width">
+      <div class="eyebrow"><span class="live"></span>Контакты</div>
+      <h2 data-appear><a href="mailto:mail@basebeauty.ru" data-brief>Обсудим проект?<svg class="icon"><use href="#diagonal"/></svg></a></h2>
+      <div class="contact-grid">
+        <div><p>Написать</p><a href="mailto:mail@basebeauty.ru">mail@basebeauty.ru</a></div>
+        <div><p>Позвонить</p><a href="tel:+79035625952">+7 (903) 562-59-52</a><a href="tel:+79037643886">+7 (903) 764-38-86</a></div>
+        <div><p>Производство</p><address>село Рыболово, 240Б</address><span>Пн–Пт, 10:00–19:00</span></div>
+      </div>
+      <div class="footer-end">
+        <a class="brand" href="#home" aria-label="Basebeauty, на главную"><img src="./mark.svg" width="58" height="36" alt=""/>basebeauty</a>
+        <span>© Basebeauty, <span id="year">2026</span></span>
+        <a href="#home">Наверх <svg class="icon up"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="reel" aria-label="Шоурил Basebeauty">
+    <button class="close" type="button" aria-label="Закрыть видео"><svg class="icon"><use href="#cross"/></svg></button>
+    <video src="./media/reel.mp4" controls playsinline preload="none" aria-label="Фотографии телестудии НТВ, концерта Игоря Крутого и Дня города Москвы под музыку"></video>
+  </dialog>
+  <dialog id="gallery" aria-labelledby="gallery-title">
+    <button class="close" type="button" aria-label="Закрыть проект"><svg class="icon"><use href="#cross"/></svg></button>
+    <img id="gallery-image" alt=""/>
+    <div class="gallery-info">
+      <div aria-live="polite">
+        <p id="gallery-meta"></p>
+        <h3 id="gallery-title"></h3>
+      </div>
+      <div class="gallery-controls">
+        <span id="gallery-position"></span>
+        <button id="prev" type="button" aria-label="Предыдущий кадр"><svg class="icon left"><use href="#arrow"/></svg></button>
+        <button id="next" type="button" aria-label="Следующий кадр"><svg class="icon"><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="brief" aria-labelledby="brief-title">
+    <button class="close" type="button" aria-label="Закрыть"><svg class="icon"><use href="#cross"/></svg></button>
+    <div class="eyebrow"><span class="live"></span>Basebeauty</div>
+    <h2 id="brief-title">Обсудить проект</h2>
+    <form>
+      <label for="format">Формат проекта</label>
+      <select id="format" name="format">
+        <option>Телестудия или шоу</option>
+        <option>Сцена или концерт</option>
+        <option>Мероприятие</option>
+        <option>Выставка или презентация</option>
+        <option>Другой проект</option>
+      </select>
+      <label for="message">Расскажите о задаче</label>
+      <textarea id="message" rows="4" name="message" placeholder="Что нужно сделать, где и к какой дате?" maxlength="700" required></textarea>
+      <p>Откроется черновик письма на <a href="mailto:mail@basebeauty.ru">mail@basebeauty.ru</a>. Прикрепить файлы и отправить письмо можно в почтовом приложении.</p>
+      <div class="brief-actions">
+        <button class="pill" type="submit">Открыть почту<svg class="icon"><use href="#diagonal"/></svg></button>
+        <button id="copy" type="button" aria-live="polite">Скопировать текст</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
